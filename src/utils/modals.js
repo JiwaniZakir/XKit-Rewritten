@@ -55,10 +55,10 @@ export const showErrorModal = exception => {
         exception.errors?.[0]?.detail,
         exception.message,
         browser.runtime?.id === undefined && 'Please refresh this browser tab!',
+        'This information can be reported to the developers.',
       ]
         .filter(Boolean)
         .join('\n\n'),
-      '\n\nThis information can be reported to the developers.',
     ],
     buttons: [modalCompleteButton],
   });
