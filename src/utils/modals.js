@@ -58,6 +58,7 @@ export const showErrorModal = exception => {
       ]
         .filter(Boolean)
         .join('\n\n'),
+      '\n\nThis information can be reported to the developers.',
     ],
     buttons: [modalCompleteButton],
   });
